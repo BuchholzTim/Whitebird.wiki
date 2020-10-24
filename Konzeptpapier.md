@@ -1,4 +1,4 @@
-# Konzeptpapier - MTI-Projekt
+# MTI-Projekt
 
 ### Grundidee der Anwendung
 
