@@ -4,7 +4,7 @@
 # Development
 ## Visual Studio Code
 Package Manager:
-https://classic.yarnpkg.com/en/docs/install/#windows-stable
+- https://classic.yarnpkg.com/en/docs/install/#windows-stable
 
 VSCode:
 - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
