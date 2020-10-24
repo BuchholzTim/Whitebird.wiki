@@ -1,10 +1,10 @@
 # Konzeptpapier - MTI-Projekt
 
-#### Grundidee der Anwendung
+### Grundidee der Anwendung
 
 Ziel des Projektes ist es ein digitales, kollaboratives Whiteboard zu entwickeln. 
 
-#### Features der Anwendung
+### Features der Anwendung
 ##### Grundfunktionalität:
 Erstellung von Accounts
 Gleichzeitiges Arbeiten am Whiteboard mit mehreren Personen 
@@ -21,7 +21,7 @@ Teilen von Whiteboards
 Containerisierung
 Internationalisierung
 
-#### Verwendete Technologien und Frameworks
+### Verwendete Technologien und Frameworks
 
 ##### Frontend Framework:
 NuxtJS: ist ein clientseitiges JavaScript-Webframework zum Erstellen von Single-Page-Webanwendungen nach dem MVVM-Muster (model-view viewmodel), es kann allerdings auch in Multipage-Webseiten für einzelne Abschnitte verwendet werden
