@@ -19,9 +19,9 @@ In Zeile:1 Zeichen:1
 ````
 
 Solution in PowerShell: 
-* Check your ExecutionPolicy with 'Get-ExecutionPolicy' should be 'restricted'
+* Check your ExecutionPolicy with `Get-ExecutionPolicy` should be 'restricted'
 
 Start PowerShell as Admin and 
-* Set-ExecutionPolicy to Remote Signed with 'Set-ExecutionPolicy RemoteSigned'
+* Set-ExecutionPolicy to Remote Signed with `Set-ExecutionPolicy RemoteSigned`
 
 
