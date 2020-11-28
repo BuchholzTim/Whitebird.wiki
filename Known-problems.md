@@ -8,6 +8,8 @@ Als Line-Endings wird LF genutzt. Dafür ist die .gitattributes zuständig. Fall
 
 
 # Backend
+Execution PowerShellScript (nest cl) not possible
+
 ```
 nest : Die Datei "C:\Users\m4rc9\AppData\Roaming\npm\nest.ps1" kann nicht geladen werden, da die Ausführung von Skripts auf diesem System deaktiviert ist. Weitere Informationen finden Sie unter "about_Execution_Policies" 
 (https:/go.microsoft.com/fwlink/?LinkID=135170).
