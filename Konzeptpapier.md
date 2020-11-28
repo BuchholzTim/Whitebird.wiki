@@ -28,13 +28,15 @@ Ziel des Projektes ist es ein digitales, kollaboratives Whiteboard zu entwickeln
   - [ ] e.g. Eisenhower-Matrix
 - [ ] Ordnerstruktur (Workspaces → Rooms → Boards)
 - [ ] Icons und Images hinzufügen
+  - [ ] Webseiten einbinden
 - [ ] Whiteboards kopieren
-- [ ] Drag & Drop funktionalitäten
+- [ ] Drag & Drop Funktionalitäten (Bilder/Sonstiges per Drag & Drop hinzufügen) 
+- [ ] Drag & Drop Funktionalitäten (Sticky Notes aufs Whiteboard ziehen,...) (Vorbereitung für Touch optimierung)Touch Optimierung
+  - [ ] Touch Optimierung 
 - [ ]  Kommentarfunktion & Chatfunktion & Timerfunktion
-- [ ] Webseiten einbinden
-- [ ] Touch Optimierung 
 - [ ] Snapshot von einem bestimmten Bereich erstellen
 - [ ]  Layouts (Objektfang)
+- [ ]  Versionierung
 
 ### Verwendete Technologien und Frameworks
 
