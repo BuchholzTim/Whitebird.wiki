@@ -6,20 +6,21 @@ Ziel des Projektes ist es ein digitales, kollaboratives Whiteboard zu entwickeln
 
 ### Features der Anwendung
 ##### Grundfunktionalität:
-- [ ] Join-Code --> Erstellung von Accounts
-- [ ] Gleichzeitiges Arbeiten am Whiteboard mit mehreren Personen 
-- [ ] Gleichzeitige Instanzen möglich 
-- [ ] Persistieren der Daten 
-- [ ] Grundlegende Werkzeuge
-  - [ ] Text (Sticky Notes)
-  - [ ] Grundlegende Objekte
-  - [ ] Löschen von Objekten
-  - [ ] Bewegen von Objekten
+- [x] Join-Code
+- [x] Gleichzeitiges Arbeiten am Whiteboard mit mehreren Personen 
+- [x] Gleichzeitige Instanzen möglich 
+- [x] Persistieren der Daten 
+- [x] Grundlegende Werkzeuge
+  - [x] Text (Sticky Notes)
+  - [x] Grundlegende Objekte
+  - [x] Löschen von Objekten
+  - [x] Bewegen von Objekten
 - [ ] Teilen von Whiteboards
-- [ ] Hintergrundbilder konfigurierbar#
+- [ ] Hintergrundbilder konfigurierbar
 - [ ] Containerisierung
 
 ##### Weitere Features:
+- [ ] Erstellung von Accounts
 - [ ] Internationalisierung
 - [ ] Nutzerverwaltung
 - [ ] Gastzugang
