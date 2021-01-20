@@ -23,8 +23,7 @@ Ziel des Projektes ist es ein digitales, kollaboratives Whiteboard zu entwickeln
 - [ ] Erstellung von Accounts
 - [ ] Internationalisierung
 - [ ] Nutzerverwaltung
-- [ ] Gastzugang
-- [ ] Freihandzeichnen
+- [x] Freihandzeichnen
 - [ ] Hintergrund-Templates-Bibliothek
   - [ ] e.g. Eisenhower-Matrix
 - [ ] Ordnerstruktur (Workspaces → Rooms → Boards)
@@ -34,10 +33,10 @@ Ziel des Projektes ist es ein digitales, kollaboratives Whiteboard zu entwickeln
 - [ ] Drag & Drop Funktionalitäten (Bilder/Sonstiges per Drag & Drop hinzufügen) 
 - [ ] Drag & Drop Funktionalitäten (Sticky Notes aufs Whiteboard ziehen,...) (Vorbereitung für Touch optimierung)Touch Optimierung
   - [ ] Touch Optimierung 
-- [ ]  Kommentarfunktion & Chatfunktion & Timerfunktion
+- [ ] Kommentarfunktion & Chatfunktion & Timerfunktion
 - [ ] Snapshot von einem bestimmten Bereich erstellen
-- [ ]  Layouts (Objektfang)
-- [ ]  Versionierung
+- [ ] Layouts (Objektfang)
+- [ ] Versionierung
 
 ### Verwendete Technologien und Frameworks
 
