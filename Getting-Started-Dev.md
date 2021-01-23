@@ -1,5 +1,5 @@
 ## Package Manager:
-- https://classic.yarnpkg.com/en/docs/install/#windows-stable
+- [Yarn](https://classic.yarnpkg.com/en/docs/install/#windows-stable)
 
 ## VSCode Extensions for developing:
 required:
