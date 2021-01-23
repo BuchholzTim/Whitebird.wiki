@@ -1,4 +1,3 @@
-# Getting Started Developers
 ## Development Setup
 ### Package Manager:
 - [Yarn](https://classic.yarnpkg.com/en/docs/install/#windows-stable)
