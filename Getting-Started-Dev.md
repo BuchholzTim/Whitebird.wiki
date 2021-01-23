@@ -26,5 +26,9 @@ recommended:
 ### Backend Framework:
 [Nestjs](https://github.com/nestjs/nest): is a framework for building efficient, scalable server-side Node.js application. The framework uses progressive JavaScript and is built with TypeScript. It also combines elements of OOP (Object Oriented Programming), FP (Functional Programming) and FRP (Functional Reactive Programming).
 
+### Socket Framework
+[Socket.IO](https://socket.io/) enables real-time, bidirectional and event-based communication.
+It works on every platform, browser or device, focusing equally on reliability and speed.
+
 ### Database
 [MongoDB](https://www.mongodb.com/): MongoDB is a source-available cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with optional schemas.
