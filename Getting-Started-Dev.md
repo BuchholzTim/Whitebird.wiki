@@ -24,16 +24,16 @@
 
    ```shell
    # Backend Server Location
-   API_URL='http://backend:3001/' <-- the ip and the port of api of our backend
-   SOCKET_URL='http://backend:3002/' <-- the ip and the port of the socket in our backend
+   API_URL='http://backend:3001/' # the ip and the port of api of our backend
+   SOCKET_URL='http://backend:3002/' # the ip and the port of the socket in our backend
    
    # Frontend Host
-   FRONTEND_HOST='http://localhost:40000' <-- the ip and the port needed for dynamic links
+   FRONTEND_HOST='http://localhost:40000' # the ip and the port needed for for the link shown to share a whiteboard
    ```
 
 4. Run the frontend with `yarn dev`.
 
-5. The frontend is now reachable under <a href="http://localhost:3000">http://localhost:3000.
+5. The frontend is now reachable under [http://localhost:3000](http://localhost:3000)
 
 
 
@@ -47,17 +47,17 @@
 
    ```shell
    # ---------------------- MONGO DB ---------------------------
-   mongo_uri=mongodb://root:asdasd@mongodb <-- the db connection string
-   mongo_dbname=backend <-- the name of our mongodb
+   mongo_uri=mongodb://root:asdasd@mongodb  # the db connection string
+   mongo_dbname=backend  # the name of our mongodb
    
    
    # -------------------- APP SETTINGS -------------------------
-   app_backend_port=3001 <-- the port of our backend
-   app_joincode_length=8 <-- the length of our joincodes
+   app_backend_port=3001  # the port of our backend
+   app_joincode_length=8  # the length of our joincodes
    
    ```
 
-4. The API-Swagger documentation is now reachable under <a href="http://localhost:3001/api">http://localhost:3001
+4. The API-Swagger documentation is now reachable under [http://localhost:3001/api](http://localhost:3001/api).
 
 
 
