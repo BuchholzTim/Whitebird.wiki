@@ -1,6 +1,6 @@
 # Setup with docker
 
-1. Clone the Repo `git clone https://github.com/BuchholzTim/Whitebird.git`.
+1. Clone the repo `git clone https://github.com/BuchholzTim/Whitebird.git`.
 2. Navigate to the `docker` folder in the project. There are two folders `whitebird_dev` and  `whitebird_prod`. For production we only need the `whitebird_prod`.
 
 2. In the `whitebird_prod` folder you can find a `docker-compose.yml` and two config files `backend.env` and `frontend.env`.
