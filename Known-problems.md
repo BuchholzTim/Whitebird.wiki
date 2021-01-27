@@ -2,8 +2,6 @@ This page is a collection of typical issues which can occur when developing.
 
 # Misc
 
-Miscellaneous known issues
-
 ## File '.../node_modules/dotenv/types' not found
 
 ![](./images/known-problems/types_not_found.png)
@@ -18,8 +16,6 @@ Als Line-Endings wird LF genutzt. Dafür ist die .gitattributes zuständig. Fall
 ---
 
 # Frontend
-
-Frontend related known issues
 
 
 
