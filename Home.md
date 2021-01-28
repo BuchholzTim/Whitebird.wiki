@@ -40,7 +40,7 @@ To run the application you can use docker to setup the application. Visit our [G
 
 #### For Developers
 
-As a developer always feel free to create issues or maybe try to add your own functionality/ feature to the project. We have created a [Getting Started for Developers](https://github.com/BuchholzTim/Whitebird/wiki/Getting-Started-Dev), where the installation steps are explained. For further information about the used [technologies](https://github.com/BuchholzTim/Whitebird/wiki/Technologies) and the [architecture](https://github.com/BuchholzTim/Whitebird/wiki/Architecture) visit the corresponding pages.
+As a developer always feel free to create issues or maybe try to add your own functionality/ feature to the project. We have created a [Getting Started for Developers](https://github.com/BuchholzTim/Whitebird/wiki/Getting-Started-Dev), where the installation steps are explained. For further information about the used [Technologies](https://github.com/BuchholzTim/Whitebird/wiki/Technologies) and the [Architecture](https://github.com/BuchholzTim/Whitebird/wiki/Architecture) visit the corresponding pages.
 
 
 
