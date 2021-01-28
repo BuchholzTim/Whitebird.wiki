@@ -1,6 +1,6 @@
 ## Architecture
 
-<img src=".\images\architecture\create-room.png" style="zoom: 110%;" />
+<img src="https://github.com/BuchholzTim/Whitebird/wiki/images/architecture/create-room.png" style="zoom: 110%;" />
 
 
 
@@ -12,7 +12,7 @@
 
 
 
-<img src=".\images\architecture\refresh-join.png" style="zoom:110%;" />
+<img src="https://github.com/BuchholzTim/Whitebird/wiki/images/architecture/refresh-join.png" style="zoom:110%;" />
 
 1. Client requests an existing whiteboard with a join-code `GET /whiteboard/{id}`.
 2. Backend retrieves existing whiteboard (including all existing objects on the whiteboard).
@@ -25,7 +25,7 @@
 
 
 
-<img src=".\images\architecture\create_update_delete_objects.png" style="zoom:110%;" />
+<img src="https://github.com/BuchholzTim/Whitebird/wiki/images/architecture/create_update_delete_objects.png" style="zoom:110%;" />
 
 1. Client creates, updates or deletes an object on the fabric.js canvas.
 2. Client sends the created, changed, updated object via socket.io to its connected room.
