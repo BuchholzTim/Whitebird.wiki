@@ -1,5 +1,5 @@
 ## Development Setup
-We recommend the following [tools to develop](https://github.com/BuchholzTim/Whitebird/wiki/Getting-Started-Dev#used-development-tools)
+We recommend the following [tools to develop](https://github.com/BuchholzTim/Whitebird/wiki/Getting-Started-Dev#used-development-tools).
 1. Clone the repo  `git clone https://github.com/BuchholzTim/Whitebird.git`.
 
 ### MongoDB
