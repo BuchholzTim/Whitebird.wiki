@@ -24,8 +24,8 @@
 
    ```shell
    # Backend Server Location
-   API_URL='http://backend:3001/' # the ip and the port of api of our backend
-   SOCKET_URL='http://backend:3002/' # the ip and the port of the socket in our backend
+   API_URL='http://localhost:3001/' # the ip and the port of api of our backend
+   SOCKET_URL='http://localhost:3002/' # the ip and the port of the socket in our backend
    
    # Frontend Host
    FRONTEND_HOST='http://localhost:40000' # the ip and the port needed for for the link shown to share a whiteboard
@@ -47,7 +47,7 @@
 
    ```shell
    # ---------------------- MONGO DB ---------------------------
-   mongo_uri=mongodb://root:asdasd@mongodb  # the db connection string
+   mongo_uri=mongodb://root:asdasd@localhost  # the db connection string
    mongo_dbname=backend  # the name of our mongodb
    
    
