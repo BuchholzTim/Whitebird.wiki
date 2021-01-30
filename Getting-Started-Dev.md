@@ -28,7 +28,7 @@
    SOCKET_URL='http://localhost:3002/' # the ip and the port of the socket in our backend
    
    # Frontend Host
-   FRONTEND_HOST='http://localhost:40000' # the ip and the port needed for for the link shown to share a whiteboard
+   FRONTEND_HOST='http://localhost:3000' # the ip and the port needed for for the link shown to share a whiteboard
    ```
 
 4. Run the frontend with `yarn dev`.
