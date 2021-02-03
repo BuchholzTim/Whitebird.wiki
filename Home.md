@@ -9,8 +9,9 @@ The application is developed as part as a study project at the [Hochschule Kaise
 
 ![Demo-Gif](./images/demo.gif)
 
-<img align="center" src="./images/demo.gif">
-
+<p align="center">
+  <img src="./images/demo.gif">
+</p>
 
 ### Features
 
