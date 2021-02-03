@@ -6,8 +6,10 @@ Whitebird is an open-source, web-based, collaborative, digital Whiteboard built 
 
 The application is developed as part as a study project at the [Hochschule Kaiserslautern](https://github.com/HochschuleKaiserslautern).
 <p align="center">
-  <img src="./images/demo.gif">
+  <img src="./images/demo.gif" style="width:100%;>
 </p>
+
+style="width:500px;height:600px;
 
 ### Features
 
