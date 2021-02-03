@@ -5,12 +5,8 @@
 Whitebird is an open-source, web-based, collaborative, digital Whiteboard built with [NestJS](https://nestjs.com/), [MongoDB](https://www.mongodb.com/), [NuxtJs](https://nuxtjs.org/) and [FabricJs](https://github.com/fabricjs/fabric.js). 
 
 The application is developed as part as a study project at the [Hochschule Kaiserslautern](https://github.com/HochschuleKaiserslautern).
-
-
-![Demo-Gif](./images/demo.gif)
-
 <p align="center">
-  <img src="./images/demo.gif">
+  <img width="auto" height="auto" src="./images/demo.gif">
 </p>
 
 ### Features
