@@ -66,12 +66,12 @@ FRONTEND_HOST='http://localhost:40000'  # the ip and the port needed for for the
 ## backend.env
 
 ```shell
-# ---------------------- MONGO DB ---------------------------
-mongo_uri=mongodb://root:asdasd@mongodb  # the db connection string
-mongo_dbname=backend  # the name of our mongodb
-
+# ---------------------- MONGODB ----------------------------
+MONGO_URI=mongodb://root:asdasd@mongodb # the db connection string
+MONGO_DBNAME=backend # the name of our mongodb
 
 # -------------------- APP SETTINGS -------------------------
-app_backend_port=3001  # the port of our backend
-app_joincode_length=8  # the length of our joincodes
+APP_BACKEND_PORT=3001 # the port of our backend
+APP_SOCKET_PORT= # the port of our socket - If you want the Socket to run on the same Port (which is required by some providers like Heroku), just leave this empty>
+APP_JOINCODE_LENGTH=8 # the length of the join-codes
 ```
