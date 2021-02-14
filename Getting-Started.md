@@ -33,7 +33,6 @@ services:
       - mongodb
     ports:
       - '40001:3001' # Backend Port API
-      - '40002:3002' # Backend Port Socket
   frontend:
     container_name: WhitebirdFrontend
     restart: 'no'
