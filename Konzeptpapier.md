@@ -15,13 +15,13 @@ Ziel des Projektes ist es ein digitales, kollaboratives Whiteboard zu entwickeln
   - [x] Grundlegende Objekte
   - [x] Löschen von Objekten
   - [x] Bewegen von Objekten
-- [ ] Teilen von Whiteboards
-- [ ] Hintergrundbilder konfigurierbar
-- [ ] Containerisierung
+- [x] Teilen von Whiteboards
+- [x] Hintergrundbilder konfigurierbar
+- [x] Containerisierung
 
 ##### Weitere Features:
 - [ ] Erstellung von Accounts
-- [ ] Internationalisierung
+- [x] Internationalisierung
 - [ ] Nutzerverwaltung
 - [x] Freihandzeichnen
 - [ ] Hintergrund-Templates-Bibliothek
@@ -30,7 +30,7 @@ Ziel des Projektes ist es ein digitales, kollaboratives Whiteboard zu entwickeln
 - [ ] Icons und Images hinzufügen
   - [ ] Webseiten einbinden
 - [ ] Whiteboards kopieren
-- [ ] Drag & Drop Funktionalitäten (Bilder/Sonstiges per Drag & Drop hinzufügen) 
+- [x] Drag & Drop Funktionalitäten (Bilder/Sonstiges per Drag & Drop hinzufügen) 
 - [ ] Drag & Drop Funktionalitäten (Sticky Notes aufs Whiteboard ziehen,...) (Vorbereitung für Touch optimierung)Touch Optimierung
   - [ ] Touch Optimierung 
 - [ ] Kommentarfunktion & Chatfunktion & Timerfunktion
