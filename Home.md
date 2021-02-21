@@ -27,6 +27,7 @@ Currently the application is in early development and contains the following fea
   - Basic geometric objects: circle, square
   - Sticky Notes
   - Basic Edit Actions: Deleting, Moving, Rotating and Scaling of objects
+    - Deleting is currently only supported by selecting & pressing the 'delete'-key.
 
 
 
