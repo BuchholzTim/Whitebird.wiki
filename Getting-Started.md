@@ -2,7 +2,7 @@
 
 1. Clone the repo `git clone https://github.com/BuchholzTim/Whitebird.git`.
 2. Navigate to the `docker` folder in the project. There are two folders `whitebird_dev` and  `whitebird_prod`. For production we only need the `whitebird_prod`.
-3. In the `whitebird_prod` folder you can find a `docker-compose.yml` and two config files `backend.env` and `frontend.env`.
+3. In the `whitebird_prod` folder you can find a `docker-compose.yml` and a config file `backend.env`.
 3. Configure all files to your needs or just use the default settings.
 4. To start the application just use `docker-compose up -d` to run the application.
 5. After successful building go to [http://localhost:40000](http://localhost:40000) (with default settings) and start collaborating!
@@ -37,7 +37,6 @@ services:
     container_name: WhitebirdFrontend
     restart: 'no'
     build: ../../frontend
-    env_file: ./frontend.env
     ports:
       - '40000:5000' # Frontend Port
 
@@ -49,7 +48,11 @@ volumes:
 
 
 
-## frontend.env
+## Frontend-Config
+
+The Frontend (currently) has to be configured by changing the following three environment-variables in the `Dockerfile` of the frontend.
+
+Nuxt needs those Values at Build-Time and doesn't recognize them, when they are set via a `frontend.env` in the `docker-compose.yml`.
 
 ```shell
 # Backend Server Location
