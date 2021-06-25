@@ -47,7 +47,7 @@ We recommend the following [tools to develop](https://github.com/BuchholzTim/Whi
 
 ```shell
 # ---------------------- MONGODB ----------------------------
-MONGO_URI=mongodb://root:asdasd@localhost# the db connection string
+MONGO_URI=mongodb://root:asdasd@localhost # the db connection string
 MONGO_DBNAME=backend # the name of our mongodb
 
 # -------------------- APP SETTINGS -------------------------
